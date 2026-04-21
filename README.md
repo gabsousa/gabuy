@@ -2,6 +2,66 @@
 
 Site institucional em React + Vite para centralizar aplicativos, começando pelo Liboo, com arquitetura escalável, rotas organizadas e documentação legal separada por app.
 
+## URL final
+
+`https://gabsousa.github.io/gabuy/`
+
+## Rodando localmente
+
+### 1. Instalar dependências
+
+```bash
+npm install
+```
+
+### 2. Iniciar ambiente de desenvolvimento
+
+```bash
+npm run dev
+```
+
+### 3. Gerar build de produção
+
+```bash
+npm run build
+```
+
+### 4. Visualizar build localmente
+
+```bash
+npm run preview
+```
+
+## Deploy automático no GitHub Pages
+
+- o deploy acontece automaticamente a cada push na branch `main`
+- o workflow está em [.github/workflows/deploy.yml](/Users/gabrielaaguiar/projetos/gabuy/.github/workflows/deploy.yml)
+- o GitHub Actions instala dependências, executa `npm run build`, envia a pasta `dist` e publica no GitHub Pages
+- a publicação final usa `actions/deploy-pages`
+
+## Checklist de deploy
+
+- confirmar que o nome do repositório é `gabuy`
+- confirmar que o `base path` em [vite.config.js](/Users/gabrielaaguiar/projetos/gabuy/vite.config.js) está como `'/gabuy/'`
+- ativar GitHub Pages em `Settings -> Pages -> Source: GitHub Actions`
+- fazer push para a branch `main`
+
+## GitHub Pages e SPA
+
+- o Vite está configurado com `base: '/gabuy/'` em [vite.config.js](/Users/gabrielaaguiar/projetos/gabuy/vite.config.js)
+- o fallback de SPA está em [public/404.html](/Users/gabrielaaguiar/projetos/gabuy/public/404.html)
+- isso evita erro ao atualizar rotas internas como `/apps/liboo/privacy` e `/apps/liboo/support`
+
+## Como alterar o base path se o repositório mudar de nome
+
+- abra [vite.config.js](/Users/gabrielaaguiar/projetos/gabuy/vite.config.js)
+- troque `'/gabuy/'` pelo novo nome, por exemplo `'/novo-repo/'`
+- depois publique novamente para que os assets e as rotas usem o novo caminho base
+
+## Estrutura e manutenção
+
+O projeto continua organizado para crescimento incremental: layout compartilhado, rotas centralizadas, conteúdo de cada app isolado e páginas legais separadas por produto.
+
 ## Arquitetura proposta
 
 ### Objetivo da estrutura
@@ -61,60 +121,10 @@ src/
 
 ### Estratégia de deploy no GitHub Pages
 
-- `vite.config.js` define `base` para produção usando o nome do repositório
+- `vite.config.js` define `base: '/gabuy/'`
 - `createBrowserRouter` usa `basename` derivado de `import.meta.env.BASE_URL`
 - `public/404.html` redireciona rotas internas para a SPA, evitando erro ao atualizar páginas como `/apps/liboo/privacy`
-- o script `npm run deploy` publica a pasta `dist` no branch `gh-pages`
-
-## Como rodar localmente
-
-### 1. Instalar dependências
-
-```bash
-npm install
-```
-
-### 2. Iniciar ambiente de desenvolvimento
-
-```bash
-npm run dev
-```
-
-### 3. Gerar build de produção
-
-```bash
-npm run build
-```
-
-### 4. Visualizar build localmente
-
-```bash
-npm run preview
-```
-
-## Publicar no GitHub Pages
-
-### Opção simples com `gh-pages`
-
-1. Confirme que o repositório no GitHub se chama `gabuy`.
-2. Instale as dependências com `npm install`.
-3. Gere e publique:
-
-```bash
-npm run deploy
-```
-
-4. No GitHub, em `Settings > Pages`, selecione o branch `gh-pages` como origem da publicação.
-
-### Se o repositório tiver outro nome
-
-Atualize o fallback em `vite.config.js`:
-
-```js
-const repositoryName = process.env.GITHUB_REPOSITORY?.split("/")[1] || "gabuy";
-```
-
-Troque `"gabuy"` pelo nome real do repositório.
+- o deploy automático é feito pelo GitHub Actions no push para `main`
 
 ## Rotas implementadas
 
