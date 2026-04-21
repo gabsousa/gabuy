@@ -1,3 +1,4 @@
+import LegalPageLayout from "../../components/LegalPageLayout";
 import LegalDocument from "../../components/LegalDocument";
 import PageMeta from "../../components/PageMeta";
 import { findAppBySlug } from "../../config/apps";
@@ -10,17 +11,17 @@ function LibooPrivacyPage() {
     <>
       <PageMeta
         title="Liboo Privacy"
-        description="Política de Privacidade institucional do aplicativo Liboo."
+        description="Política de Privacidade."
       />
 
-      <section className="container page-section">
+      
         <LegalDocument
+          className="legal-document--app"
           title="Política de Privacidade do Liboo"
           summary="Este documento reúne os principais compromissos de transparência e proteção de dados relacionados ao uso do aplicativo."
           updatedAt={liboo.legalUpdatedAt}
           sections={libooPrivacySections}
         />
-      </section>
     </>
   );
 }

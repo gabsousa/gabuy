@@ -1,6 +1,6 @@
-function LegalDocument({ title, summary, updatedAt, sections }) {
+function LegalDocument({ title, summary, updatedAt, sections, className = "" }) {
   return (
-    <section className="legal-document">
+    <section className={`legal-document ${className}`.trim()}>
       <header className="page-hero page-hero--compact">
         <div className="page-hero__content">
           <span className="eyebrow">Documento legal</span>
