@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>gabuy</title>
+    <script>
+      (function redirectToSpa() {
+        const segments = window.location.pathname.split("/").filter(Boolean);
+        const repositorySegment = segments[0] || "";
+        const basePath = repositorySegment ? "/" + repositorySegment : "";
+        const routePath = window.location.pathname.slice(basePath.length + 1);
+        const search = window.location.search
+          ? window.location.search.replace(/^\?/, "?").replace(/&/g, "~and~")
+          : "";
+        const destination =
+          window.location.origin +
+          basePath +
+          "/?/" +
+          routePath +
+          search +
+          window.location.hash;
+
+        window.location.replace(destination);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
