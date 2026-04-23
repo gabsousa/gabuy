@@ -1,195 +1,237 @@
-export const libooOverview = {
-  title: "Leitura organizada, biblioteca viva.",
-  subtitle:
-    "Liboo e um app para quem quer reunir biblioteca pessoal, leitura em EPUB, progresso, notas e contexto em uma experiencia leve e bem resolvida.",
+export const libooDownloadHref = "/apps/liboo/support";
+
+export const libooHero = {
+  badge: "Feito para quem ama ler",
+  title: "Sua biblioteca pessoal, bonita e organizada",
   description:
-    "Dentro do ecossistema gabuy, o Liboo funciona como um produto com identidade propria: uma experiencia pensada para organizar livros, acompanhar leituras e deixar o habito de ler mais claro no dia a dia.",
-  highlights: [
-    "Biblioteca pessoal com cara de acervo de verdade.",
-    "Leitor EPUB integrado ao fluxo do app.",
-    "Notas, avaliacoes e status organizados sem atrito.",
+    "Organize livros, acompanhe leituras, escreva resenhas e transforme sua rotina de leitura em uma experiencia mais leve, visual e inspiradora.",
+  primaryAction: {
+    label: "Baixar app",
+    href: libooDownloadHref,
+  },
+  secondaryAction: {
+    label: "Conhecer recursos",
+    href: "#recursos",
+  },
+  floatingCards: [
+    {
+      title: "Meta de leitura",
+      value: "18 / 24",
+      description: "livros este ano",
+    },
+    {
+      title: "Resenha recente",
+      value: "Uma historia emocionante e necessaria.",
+      description: "5 estrelas",
+    },
+    {
+      title: "Progresso",
+      value: "68%",
+      description: "leitura atual",
+    },
   ],
 };
 
-export const libooHeroStats = [
-  {
-    value: "EPUB",
-    label: "Leitura com contexto dentro da propria biblioteca",
-  },
-  {
-    value: "Notas",
-    label: "Registros e avaliacoes para lembrar o que importou",
-  },
-  {
-    value: "Status",
-    label: "Prateleiras e progresso para acompanhar cada livro",
-  },
-];
-
 export const libooBenefits = [
   {
-    kicker: "Clareza",
-    title: "Sua biblioteca deixa de ser uma lista solta.",
-    description:
-      "O Liboo organiza livros, estados de leitura e historico de uso em uma estrutura mais clara, ajudando voce a enxergar o que esta lendo, o que quer retomar e o que ja concluiu.",
+    icon: "shelf",
+    title: "Organize sua estante",
+    description: "Monte sua biblioteca digital do seu jeito, com mais clareza e menos bagunca.",
   },
   {
-    kicker: "Ritmo",
-    title: "Acompanhar leitura fica natural.",
-    description:
-      "Em vez de depender da memoria, voce consegue registrar andamento, marcar status e manter um panorama consistente da sua rotina como leitor.",
+    icon: "progress",
+    title: "Acompanhe seu progresso",
+    description: "Veja o que esta lendo, o que ja terminou e o que quer ler depois.",
   },
   {
-    kicker: "Memoria",
-    title: "Notas e avaliacoes viram parte da experiencia.",
-    description:
-      "O app ajuda a guardar impressoes, registrar qualidade da leitura e preservar referencias que normalmente se perdem depois que o livro acaba.",
-  },
-];
-
-export const libooFeatures = [
-  {
-    kicker: "Biblioteca",
-    title: "Organizacao da biblioteca pessoal",
-    description:
-      "Agrupe seus livros com uma estrutura mais intuitiva, sem transformar a biblioteca em um arquivo desordenado.",
+    icon: "notes",
+    title: "Salve resenhas e notas",
+    description: "De notas, escreva resenhas e registre as impressoes que marcaram cada leitura.",
   },
   {
-    kicker: "Leitura",
-    title: "Leitor EPUB integrado",
-    description:
-      "Abra e acompanhe livros em EPUB dentro de um fluxo que conversa com o restante do app, sem separar leitura e organizacao.",
-  },
-  {
-    kicker: "Progresso",
-    title: "Prateleiras e status",
-    description:
-      "Use estados como lendo, pausado, concluido ou planejado para manter seu acervo sempre vivo e atual.",
-  },
-  {
-    kicker: "Registro",
-    title: "Avaliacoes e notas",
-    description:
-      "Guarde opinioes e destaques para construir um historico de leitura que continua util mesmo depois do livro fechado.",
-  },
-  {
-    kicker: "Experiencia",
-    title: "Fluxo mais agradavel para leitores",
-    description:
-      "A interface foi pensada para reduzir atrito, valorizar conteudo e transmitir sensacao de produto cuidado, e nao de ferramenta improvisada.",
-  },
-  {
-    kicker: "Confianca",
-    title: "Base institucional ja pronta",
-    description:
-      "Privacidade, termos e suporte ficam acessiveis dentro do proprio mini-site do app, reforcando clareza e confianca.",
+    icon: "journey",
+    title: "Descubra sua jornada",
+    description: "Estatisticas e insights ajudam voce a entender melhor sua vida de leitura.",
   },
 ];
 
 export const libooHowItWorks = [
   {
-    title: "Monte sua biblioteca",
+    number: "01",
+    title: "Adicione seus livros",
     description:
-      "Adicione livros e estruture sua colecao pessoal com uma organizacao que favorece consulta e continuidade.",
+      "Monte sua biblioteca digital de forma rapida e agradavel, reunindo os livros que fazem parte da sua rotina.",
+    illustration: "stack",
+    mockup: "add-book",
   },
   {
-    title: "Defina o momento de cada leitura",
+    number: "02",
+    title: "Acompanhe sua leitura",
     description:
-      "Classifique o que esta em andamento, o que ficou em pausa e o que voce quer ler depois para evitar dispersao.",
+      "Veja o que esta lendo, o que ja concluiu e o que quer retomar depois, tudo em um fluxo simples.",
+    illustration: "open-book",
+    mockup: "reading-list",
   },
   {
-    title: "Leia e acompanhe progresso",
+    number: "03",
+    title: "Registre suas impressoes",
     description:
-      "Use o leitor EPUB e registre sua evolucao de forma simples, sem quebrar o fluxo entre leitura e organizacao.",
-  },
-  {
-    title: "Feche o ciclo com notas e avaliacao",
-    description:
-      "Quando terminar, deixe a experiencia registrada para que cada leitura continue fazendo sentido no futuro.",
+      "De notas, escreva resenhas e preserve sua experiencia com cada livro de forma bonita e organizada.",
+    illustration: "pen-note",
+    mockup: "review",
   },
 ];
 
-export const libooHighlights = [
+export const libooScreenshots = [
   {
-    kicker: "Produto",
-    title: "Pensado para leitores que gostam de contexto, nao apenas contagem.",
-    description:
-      "Liboo nao gira so em torno de marcar paginas. Ele ajuda a construir uma biblioteca que voce entende e uma rotina que continua util ao longo do tempo.",
+    title: "Sua biblioteca",
+    mockup: "library",
   },
   {
-    kicker: "Interface",
-    title: "Um visual mais calmo, editorial e focado no conteudo.",
-    description:
-      "A identidade do produto mistura leveza, contraste e blocos bem definidos para passar sensacao de app premium sem cair em exagero visual.",
+    title: "Estatisticas",
+    mockup: "stats",
   },
   {
-    kicker: "Ecossistema",
-    title: "Mini-site proprio dentro do gabuy.",
-    description:
-      "A home do Liboo ganha voz propria, mas continua conectada ao hub principal, facilitando crescimento futuro para novos apps com o mesmo padrao.",
+    title: "Leitura atual",
+    mockup: "current-reading",
+  },
+  {
+    title: "Avaliacoes",
+    mockup: "ratings",
+  },
+  {
+    title: "Metas de leitura",
+    mockup: "goals",
+  },
+];
+
+export const libooEmotionalHighlight = {
+  title: "Mais do que organizar livros. E viver sua leitura.",
+  description:
+    "O Liboo foi pensado para quem gosta de transformar leitura em memoria, rotina e aconchego, sem abrir mao de um app bonito e facil de usar.",
+};
+
+export const libooFeatureGrid = [
+  {
+    icon: "shelf",
+    title: "Estante personalizada",
+    description: "Organize como quiser e do seu jeito.",
+  },
+  {
+    icon: "bookmark",
+    title: "Status de leitura",
+    description: "Atual, concluido ou quero ler.",
+  },
+  {
+    icon: "notes",
+    title: "Notas e resenhas",
+    description: "Registre pensamentos e avaliacoes.",
+  },
+  {
+    icon: "stats",
+    title: "Estatisticas mensais",
+    description: "Insights para entender seus habitos.",
+  },
+  {
+    icon: "progress",
+    title: "Progresso",
+    description: "Veja sua evolucao durante cada leitura.",
+  },
+  {
+    icon: "sparkle",
+    title: "Experiencia visual",
+    description: "Bonita, leve e intuitiva em cada tela.",
   },
 ];
 
 export const libooFaqs = [
   {
-    question: "O Liboo serve apenas para organizar livros ou tambem para ler?",
+    question: "O Liboo e apenas para organizar livros?",
     answer:
-      "Ele foi pensado para as duas frentes: organizar a biblioteca pessoal e oferecer experiencia de leitura em EPUB dentro do mesmo fluxo.",
+      "Nao. O app combina organizacao da biblioteca, acompanhamento de leitura, notas, resenhas e experiencia visual para quem quer viver a leitura em um lugar so.",
   },
   {
-    question: "Preciso estar sempre online para usar o app?",
+    question: "Consigo acompanhar o progresso dos meus livros?",
     answer:
-      "Nem toda experiencia depende de internet. Parte da organizacao e dos dados do app pode permanecer local no dispositivo, enquanto alguns recursos operacionais e integracoes usam conexao quando necessario.",
+      "Sim. O Liboo foi pensado para mostrar status, progresso e metas de leitura de forma clara, ajudando voce a manter ritmo e continuidade.",
   },
   {
-    question: "Consigo acompanhar o que li e registrar opinioes?",
+    question: "Posso guardar minhas impressoes sobre cada leitura?",
     answer:
-      "Sim. O Liboo foi desenhado para acomodar status de leitura, progresso, notas e avaliacoes, ajudando a preservar memoria e contexto das leituras.",
+      "Sim. O app abre espaco para notas e resenhas, para que cada livro continue fazendo sentido mesmo depois de concluido.",
   },
   {
     question: "Onde encontro informacoes institucionais do app?",
     answer:
-      "As paginas de privacidade, termos e suporte ficam dentro do proprio mini-site do Liboo, o que torna o produto mais transparente e facil de manter.",
-  },
-  {
-    question: "O suporte ja existe ou e apenas ilustrativo?",
-    answer:
-      "O canal de suporte ja esta disponivel e foi estruturado para evoluir no futuro para uma central de ajuda mais completa.",
+      "As paginas de privacidade, termos e suporte fazem parte do proprio mini-site do Liboo dentro do gabuy, mantendo a experiencia mais coerente.",
   },
 ];
 
-export const libooCta = {
-  eyebrow: "Pronto para conhecer melhor",
-  title: "Entre no universo do Liboo pelo canal que faz mais sentido para voce.",
+export const libooFinalCta = {
+  title: "Comece a organizar sua vida de leitura com o Liboo",
   description:
-    "Explore os documentos institucionais, fale com suporte ou siga direto para a visao geral do app dentro do ecossistema gabuy.",
-  actions: [
+    "Entre no universo do app e veja como biblioteca, progresso e memoria podem conviver em uma experiencia mais bonita e organizada.",
+  primaryAction: {
+    label: "Baixar agora",
+    href: libooDownloadHref,
+  },
+  secondaryAction: {
+    label: "Ver politica de privacidade",
+    href: "/apps/liboo/privacy",
+  },
+};
+
+export const libooFooterLinks = [
+  {
+    label: "Privacidade",
+    href: "https://gabsousa.github.io/gabuy/apps/liboo/privacy",
+  },
+  {
+    label: "Termos",
+    href: "https://gabsousa.github.io/gabuy/apps/liboo/terms",
+  },
+  {
+    label: "Contato",
+    href: "mailto:contato@liboo.app",
+  },
+];
+
+export const libooSupportContent = {
+  summary:
+    "A pagina de suporte concentra o ponto oficial de contato do Liboo e continua pronta para evoluir para uma central completa de ajuda.",
+  intro:
+    "Se voce precisa tirar duvidas, reportar algum comportamento inesperado ou tratar temas institucionais do app, este e o canal oficial do Liboo.",
+  expectations: [
     {
-      label: "Falar com suporte",
-      to: "/apps/liboo/support",
+      icon: "message",
+      title: "Suporte do produto",
+      description: "Envie duvidas de uso, feedback de experiencia e apontamentos sobre o funcionamento do app.",
     },
     {
-      label: "Ler politica de privacidade",
-      to: "/apps/liboo/privacy",
-      variant: "ghost",
+      icon: "shield",
+      title: "Assuntos institucionais",
+      description: "Privacidade, termos e solicitacoes relacionadas a documentos oficiais podem partir daqui.",
+    },
+    {
+      icon: "sparkle",
+      title: "Base para crescer",
+      description: "A estrutura desta pagina ja foi pensada para evoluir no futuro para FAQ, artigos e central de ajuda.",
     },
   ],
-  links: [
+  channels: [
     {
-      label: "Home do Liboo",
-      to: "/apps/liboo",
+      title: "Contato principal",
+      description:
+        "Envie duvidas, solicitacoes de suporte ou apontamentos relacionados ao Liboo pelo e-mail institucional.",
+      actionLabel: "Enviar e-mail",
+      actionHref: "mailto:contato@gabuy.app?subject=Suporte%20Liboo",
     },
     {
-      label: "Politica de Privacidade",
-      to: "/apps/liboo/privacy",
-    },
-    {
-      label: "Termos de Uso",
-      to: "/apps/liboo/terms",
-    },
-    {
-      label: "Suporte",
-      to: "/apps/liboo/support",
+      title: "Assuntos legais",
+      description:
+        "Solicitacoes relacionadas a privacidade, termos ou tratamento de dados podem usar o mesmo canal, com o assunto indicando o tema.",
+      actionLabel: "Ver privacidade",
+      actionHref: "/apps/liboo/privacy",
     },
   ],
 };
@@ -406,43 +448,3 @@ export const libooTermsSections = [
     ],
   },
 ];
-
-export const libooSupportContent = {
-  summary:
-    "A página de suporte foi criada para funcionar hoje como canal direto de contato e, no futuro, evoluir para uma central completa de ajuda com perguntas frequentes, status e documentação.",
-  intro:
-    "Se voce precisa tirar duvidas, reportar comportamento inesperado ou tratar assuntos institucionais do produto, este e o ponto oficial de contato do Liboo.",
-  expectations: [
-    {
-      title: "Suporte do produto",
-      description:
-        "Canal indicado para duvidas de uso, mensagens sobre funcionamento do app e apontamentos de experiencia.",
-    },
-    {
-      title: "Assuntos institucionais",
-      description:
-        "Solicitacoes ligadas a privacidade, termos e documentos oficiais podem partir daqui e ser direcionadas adequadamente.",
-    },
-    {
-      title: "Base para crescer",
-      description:
-        "A estrutura desta pagina foi pensada para evoluir depois para FAQ, artigos e central de ajuda sem refazer a identidade do app.",
-    },
-  ],
-  channels: [
-    {
-      title: "Contato principal",
-      description:
-        "Envie dúvidas, solicitações de suporte ou apontamentos relacionados ao Liboo pelo e-mail institucional.",
-      actionLabel: "Enviar e-mail",
-      actionHref: "mailto:contato@gabuy.app?subject=Suporte%20Liboo",
-    },
-    {
-      title: "Assuntos legais",
-      description:
-        "Solicitações relacionadas à privacidade, termos ou tratamento de dados podem usar o mesmo canal, com o assunto indicando o tema.",
-      actionLabel: "Ver privacidade",
-      actionHref: "/apps/liboo/privacy",
-    },
-  ],
-};
